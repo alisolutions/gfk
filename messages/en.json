@@ -1,0 +1,12 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "services": "Services",
+    "industries": "Industries & Products",
+    "markets": "Markets",
+    "about": "About Us",
+    "resources": "Resources",
+    "contact": "Contact Us",
+    "getConsultation": "Get a Free Consultation"
+  }
+}
